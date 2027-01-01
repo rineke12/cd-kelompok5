@@ -1,0 +1,4 @@
+# tutup file rahasia dari browser
+<FilesMatch "(\.sql|\.md|^config.*\.php|^\.gitignore)$">
+    Require all denied
+</FilesMatch>
